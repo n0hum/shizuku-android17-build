@@ -1,6 +1,6 @@
-# Shizuku — Unofficial Android 17 ARM64 Build
+# Shizuku — Unofficial Android 17 Build
 
-An unofficial Shizuku build with an Android 17 compatibility patch.
+Documentation of an unofficial Shizuku build with an Android 17 compatibility patch.
 
 ## Background
 
@@ -8,14 +8,14 @@ After updating my Google Pixel 8 Pro to Android 17, I encountered a Shizuku comp
 
 I found an existing community patch, compiled the application with the assistance of OpenAI Codex, and successfully tested it on my device.
 
-I originally created this build for personal use and later shared it with the 4PDA community.
+Originally compiled for personal use, the build was later shared with the 4PDA community.
 
 ## Build information
 
 | Parameter | Value |
 |---|---|
 | Version | 13.6.0.r1092.8a7c4529 |
-| Architecture | arm64-v8a |
+| Architectures | arm64-v8a, armeabi-v7a, x86, x86_64 |
 | Tested device | Google Pixel 8 Pro |
 | Android version | Android 17 |
 | Original publication | July 16, 2026 |
@@ -23,11 +23,13 @@ I originally created this build for personal use and later shared it with the 4P
 
 ## Compatibility
 
-This build has only been tested on the Google Pixel 8 Pro. Compatibility with other ARM64 devices is unverified.
+The build has only been tested on the Google Pixel 8 Pro. Compatibility with other devices is unverified.
 
-## Installation
+## APK checksum
 
-A clean installation is required. Uninstall the existing Shizuku application before installing this build.
+SHA-256:
+
+`dc037e6fd72e912a2fcec867db92d745eeeceef94282b0d9cc26a6f91f23e06e`
 
 ## Credits
 
@@ -36,12 +38,12 @@ A clean installation is required. Uninstall the existing Shizuku application bef
 - Original patch: [Pull Request #2233](https://github.com/RikkaApps/Shizuku/pull/2233)
 - Build assistance: OpenAI Codex
 
-My contribution consists of compilation, device testing and community distribution.
+My contribution consists of compilation, device testing, documentation and community distribution.
 
 ## Disclaimer
 
-This is an unofficial build and is not affiliated with or endorsed by the official Shizuku developers.
+This repository documents an unofficial build and does not distribute APK files or modified source code. It is not affiliated with or endorsed by the official Shizuku developers.
 
 ## License
 
-The upstream source code is licensed under Apache 2.0. Please refer to the original repository for licensing and branding requirements.
+The upstream project is licensed under Apache 2.0. All rights and credits belong to their respective owners.
