@@ -20,6 +20,7 @@ I originally created this build for personal use and later shared it with the 4P
 | Android version | Android 17 |
 | Original publication | July 16, 2026 |
 | 4PDA downloads | 3,240+ |
+| Original post | [4PDA](https://4pda.to/forum/index.php?showtopic=965133&view=findpost&p=144277983) |
 
 ## Compatibility
 
